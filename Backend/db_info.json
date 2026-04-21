@@ -1,0 +1,107 @@
+{
+    "tbl_activity_child": {
+        "columns": [
+            "acitivity_child_id",
+            "activity_master_id",
+            "organizer",
+            "venue",
+            "duration",
+            "certificate_url"
+        ],
+        "count": "Error"
+    },
+    "tbl_activity_master": {
+        "columns": [
+            "activity_master_id",
+            "faculty_id",
+            "activity_type_id",
+            "title",
+            "year",
+            "created_at"
+        ],
+        "count": "Error"
+    },
+    "tbl_activity_type": {
+        "columns": [
+            "activity_type_id",
+            "activity_type_category",
+            "activity_type_name"
+        ],
+        "count": "Error"
+    },
+    "tbl_dept": {
+        "columns": [
+            "dept_id",
+            "dept_name"
+        ],
+        "count": "Error"
+    },
+    "tbl_faculty": {
+        "columns": [
+            "faculty_id",
+            "name",
+            "qualification",
+            "designation",
+            "dept_id",
+            "experience",
+            "college_mail",
+            "status",
+            "join_date"
+        ],
+        "count": "Error"
+    },
+    "tbl_login": {
+        "columns": [
+            "login_id",
+            "username",
+            "password",
+            "login_type"
+        ],
+        "count": "Error"
+    },
+    "tbl_notification": {
+        "columns": [
+            "notification_id",
+            "sender_type",
+            "receiver_type",
+            "receiver_id",
+            "message",
+            "target_route",
+            "is_read",
+            "created_at"
+        ],
+        "count": "Error"
+    },
+    "tbl_patent_child": {
+        "columns": [
+            "patent_child_id",
+            "activity_master_id",
+            "patent_no",
+            "status",
+            "application_date"
+        ],
+        "count": "Error"
+    },
+    "tbl_profile": {
+        "columns": [
+            "profile_id",
+            "faculty_id",
+            "bio",
+            "research_interest",
+            "profile_photo",
+            "last_updated"
+        ],
+        "count": "Error"
+    },
+    "tbl_publication_child": {
+        "columns": [
+            "publication_child_id",
+            "activity_master_id",
+            "journal_or_conference",
+            "issn_isbn",
+            "authors",
+            "publication_url"
+        ],
+        "count": "Error"
+    }
+}

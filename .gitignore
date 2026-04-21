@@ -1,0 +1,25 @@
+# General
+.vscode/
+.DS_Store
+*.log
+*.txt
+
+# Backend
+Backend/venv/
+Backend/__pycache__/
+Backend/*.pyc
+Backend/.env
+Backend/instance/
+Backend/qr_codes/
+Backend/uploads/
+Backend/portfolios/
+
+# Frontend
+frames/node_modules/
+frames/build/
+frames/.env
+frames/.eslintcache
+
+# Root folders for generated content
+uploads/
+portfolios/
